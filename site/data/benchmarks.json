@@ -1,0 +1,39 @@
+{
+  "note": "Sector-level figures published by the Reserve Bank of India. Entered by hand because RBI's data portal does not allow automated downloads; update once a year when RBI publishes the next study.",
+  "studies": [
+    {
+      "id": "listed-ngnf-2024-25",
+      "title": "Performance of the private corporate business sector, 2024-25 (3,902 listed non-government non-financial companies)",
+      "published": "2025-06-26",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=60711"
+    },
+    {
+      "id": "ngnf-public-2024-25",
+      "title": "Finances of non-government non-financial public limited companies, 2024-25 (7,992 companies)",
+      "published": "2026-03-30",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62475"
+    }
+  ],
+  "groups": {
+    "manufacturing": {
+      "label": "Listed manufacturing companies",
+      "ebitdaMargin": {"value": 0.142, "study": "listed-ngnf-2024-25", "label": "Operating profit margin"},
+      "revGrowth": {"value": 0.060, "study": "listed-ngnf-2024-25", "label": "Sales growth"},
+      "costPct": {"value": 0.557, "study": "listed-ngnf-2024-25", "label": "Raw material cost to sales"}
+    },
+    "it": {
+      "label": "Listed IT companies",
+      "ebitdaMargin": {"value": 0.219, "study": "listed-ngnf-2024-25", "label": "Operating profit margin"},
+      "revGrowth": {"value": 0.071, "study": "listed-ngnf-2024-25", "label": "Sales growth"}
+    },
+    "services": {
+      "label": "Listed non-IT services companies",
+      "ebitdaMargin": {"value": 0.221, "study": "listed-ngnf-2024-25", "label": "Operating profit margin"}
+    }
+  },
+  "aggregate": {
+    "label": "All non-government non-financial public limited companies",
+    "de": {"value": 0.298, "study": "ngnf-public-2024-25", "label": "Debt to equity"},
+    "revGrowth": {"value": 0.078, "study": "ngnf-public-2024-25", "label": "Net sales growth"}
+  }
+}

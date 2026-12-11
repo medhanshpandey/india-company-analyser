@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India Company Analyser</title>
+<meta name="description" content="Analyse Indian listed companies: working capital, profitability, red flags and realistic improvement targets.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="in">
+    <a class="brand" href="#/">India Company Analyser<small>financial health · red flags · realistic targets</small></a>
+    <div class="search" role="search">
+      <label for="q" class="vh">Search companies</label>
+      <input id="q" type="search" placeholder="Search company or NSE symbol…" autocomplete="off" aria-controls="qres" aria-expanded="false">
+      <div id="qres" class="qres" role="listbox" hidden></div>
+    </div>
+  </div>
+</header>
+<nav class="navbar" aria-label="Main"><div class="in" id="nav">
+  <a href="#/" data-r="home">Home</a><a href="#/industries" data-r="industries">Industries</a>
+  <a href="#/upload" data-r="upload">Add data</a><a href="#/method" data-r="method">Method &amp; sources</a>
+</div></nav>
+<main class="main" id="main" tabindex="-1"><h1>India Company Analyser</h1><p class="sub">Loading the company directory…</p></main>
+<footer class="foot"><div class="in" id="foot"></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/plotly.js-basic-dist-min@2.35.2/plotly-basic.min.js" defer></script>
+<script src="js/engine.js"></script>
+<script src="js/importers.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
